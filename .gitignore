@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+*.log
+saved_models/
+outputs/
+plots/
+.ipynb_checkpoints/
+*.keras
